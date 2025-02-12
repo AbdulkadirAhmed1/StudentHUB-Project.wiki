@@ -22,7 +22,7 @@
 **studenthubApp (Folder with all Codes):**
  - **app:** tab section Has the folder for all .tsx files (calendar.tsx, advising.tsx, groupchat.tsx) for frontend UI
  - **assets:** fonts and image section: .ttf (TrueType font file) for font selection in frontend and .png images for logos and other image usage for user interface
- - **components:** Has all UI Components for App page in .tsx TypeScript files for different Navigation and Logo Usage
+ - **components:** Has all UI Components for App page in .tsx TypeScript files for different Navigation and Logo Usage. Also has the **tests folder for test cases** with the frontend
  - **constants:** holds colour file for all colour styles and usages in the app
  - **data:** Holds advising data file for interaction options with chatbot for academic advising
  - **hooks:** Holds all basis for React Native application in the usage of different themes and colours
