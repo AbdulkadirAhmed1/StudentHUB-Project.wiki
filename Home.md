@@ -45,4 +45,7 @@
 
 **yarn.lock:** Auto Generated file by the yarn package for reproduction across different environments.
 
+**backend**
+- **server.js:** For creating the backend of the app and helps with connections in database and frontend, for the environment 
+
 **Architecture of the System and Interfaces:** Found on. Pages 6 to 9 of **Student-HUB Project ITR0(copy 1.1).pdf:** Document
