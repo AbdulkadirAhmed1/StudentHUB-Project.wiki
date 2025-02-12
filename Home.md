@@ -17,7 +17,7 @@ Planning Document: For all information related to Planning
 
 Project Proposal: All information related to asking about our project to the professor for verification
 
-Student-HUB Project ITR0(copy 1.1).pdf: The complete document for ITR0 featuring vision statement, big user stories, broken down user stories, and plan per iteration.
+Student-HUB Project ITR0(copy 1.1).pdf: The complete document for ITR0 featuring vision statement, big user stories, broken down user stories, and plan per iteration. Also includes the Overall Architecture of the System (Pages 6 - 9) in the ITR0 document.
 
 studenthubApp (Folder with all Codes):
  - app: tab sectionHas the folder for all .tsx files (calendar.tsx, advising.tsx, groupchat.tsx)
