@@ -1,51 +1,106 @@
-**Welcome to the StudentHUB-Project wiki!**
+# **📖 StudentHUB-Project Wiki**
 
-**Content of The Project**
+## **Welcome to the StudentHUB-Project Wiki!**
+Welcome to the **StudentHUB Project**, a **multi-generation software solution** evolving from a **mobile app → website → desktop application**. This wiki provides an organized overview of the **project structure, documentation, versioning, and setup process**.
 
-**.expo:** Auto-Managed folder using Expo Go for Development of App through React-Native
+---
 
-**node_modules:** Contains all dependencies of the project
+## **📂 Repository Structure**
 
+### **📌 Core Project Files & Documentation**
+- 📂 **[frontend](frontend)** → Contains all frontend files.  
 
-**Brainstorming:** Pre Programming File from ITR0 and first meeting to talk about ideas
+- 📂 **[backend](backend)** → Contains all backend files. 
 
-**DevLogs.md:** More in-depth work about how to use the repo to contribute to open-source and how to use Expo Go to see the development process
+- 📄 **.gitignore** → Defines files that should be excluded from Git commits.
+- 📄 **[INSTALLATION_GUIDE.md](INSTALLATION_GUIDE.md)** → Guide on how to **set up, run, and test** the StudentHUB app.  
+  - 📌 Explains **project structure**, **versioning**, and **generational development**.  
+  - 📌 Covers both **technical setup** and the **long-term roadmap** of the project.  
 
-**log.txt:** All talks and meeting labelled throughout the process for information about new discussion throughout the iterations
+- 📄 **[FRONTEND_SETUP.md](frontend/FRONTEND_SETUP.md)** → Step-by-step **frontend setup guide** using **React Native & Expo**.  
 
-**Planning Document:** For all information related to Planning 
+- 📄 **[BRAINSTORMING](BRAINSTORMING)** → **Early concept document** that shows how this project started with basic ideas and evolved into a structured plan.  
 
-**Project Proposal:** All information related to asking about our project to the professor for verification
+- 📄 **[Student-HUB Project ITR0(copy 1.1).pdf](Student-HUB%20Project%20ITR0(copy%201.1).pdf)**  
+  - 📌 **Vision statement, big user stories, and system architecture** (Pages 6 - 9).  
+  - 📌 Documents how the **project is structured** and **planned across multiple iterations**.   
 
-**Student-HUB Project ITR0(copy 1.1).pdf:** The complete document for ITR0 featuring vision statement, big user stories, broken down user stories, and plan per iteration. Also includes the Overall Architecture of the System (Pages 6 - 9) in the ITR0 document.
+- 📄 **[Project Proposal.pdf](Project%20Proposal.pdf)** → **Official project Proposal document**.  
 
-**studenthubApp (Folder with all Codes):**
- - **app:** tab section Has the folder for all .tsx files (calendar.tsx, advising.tsx, groupchat.tsx) for frontend UI
- - **assets:** fonts and image section: .ttf (TrueType font file) for font selection in frontend and .png images for logos and other image usage for user interface
- - **components:** Has all UI Components for App page in .tsx TypeScript files for different Navigation and Logo Usage. Also has the **tests folder for test cases** with the frontend
- - **constants:** holds colour file for all colour styles and usages in the app
- - **data:** Holds advising data file for interaction options with chatbot for academic advising
- - **hooks:** Holds all basis for React Native application in the usage of different themes and colours
- - **models:** Holds the Advising Response Package for communication with the data and advising.tsx files for the development of the academic advising assistant 
- - **scripts:** Folder containing reset-project.js for project configuration
- 
-**.gitignore:** Files not Needed to be shown
+- 📄 **[log.txt](log.txt)** → **Chronological log of meetings, discussions, and key decisions** throughout development.  
 
-**app.json:** Set the Configurations of the app for expo go and react native and also helping with deployment. Also describes the settings for different platforms (ie IOS and Android)
+---
 
-**eas.json:** Configuring workflows in the expo for development process and production in different technology environments 
+## **📂 Frontend (React Native & Expo)**
+📌 **Location:** `frontend/`  
+The **frontend** is developed using **React Native & Expo**, ensuring **cross-platform** compatibility for both **iOS and Android**.
 
-**package-lock.json:** Auto downloaded file when running node.js commands in terminal and helps in dependencies
+### **🔹 Key Directories & Files**
+- 📂 **`app/`** → Contains **all primary UI screens & navigation** (e.g., `calendar.tsx`, `advising.tsx`).  
+- 📂 **`assets/`** → Holds **fonts (.ttf) & images (.png)** for UI branding.  
+- 📂 **`components/`** → **Reusable UI components** & a **tests folder** for frontend unit tests.  
+- 📂 **`constants/`** → Stores **color themes & global styles**.  
+- 📂 **`data/`** → Advising **chatbot response dataset**.  
+- 📂 **`hooks/`** → Custom React Native hooks for UI & theme management.  
+- 📂 **`models/`** → Defines **Advising Response logic**, used by `advising.tsx`.  
+- 📂 **`scripts/`** → Utility scripts like **reset-project.js** for configuration resets.  
 
-**package.json:** Contains all data and scripts for the app building and also holds dependencies
+📌 **Frontend Development Logs:**  
+- 📄 **[DevLogsFrontEnd.md](frontend/DevLogsFrontEnd.md)** → Tracks frontend updates from **Log 1.x to Log x.x**.  
 
-**README.md:** Explanation of what the repo is about and team introductions
+---
 
-**tsconfig.json:** For compilation of Typescript in the compiler and behaviour of the project
+## **📂 Backend (Express.js & MongoDB)**
+📌 **Location:** `backend/`  
+The **backend** is built using **Express.js (Node.js) and MongoDB**, providing a **RESTful API** for the StudentHUB app.  
 
-**yarn.lock:** Auto Generated file by the yarn package for reproduction across different environments.
+### **🔹 Key Backend Files**
+- 📄 **`server.js`** → **Core backend file** handling API requests, database connections, and business logic.  
+- 📄 **`routes/`** → Contains **API routes** for handling user requests.  
+- 📄 **`models/`** → Defines **MongoDB database schemas**.  
 
-**backend**
-- **server.js:** For creating the backend of the app and helps with connections in database and frontend, for the environment 
+📌 **Backend Development Logs:**  
+- 📄 **[DevLogsBackEnd.md](backend/DevLogsBackEnd.md)** → Tracks backend changes from **back v1.x to back v2.x**.  
 
-**Architecture of the System and Interfaces:** Found on. Pages 6 to 9 of **Student-HUB Project ITR0(copy 1.1).pdf:** Document
+---
+
+## **🔖 Versioning & Generational Development Plan**
+The **StudentHUB project** is structured into **generations**, each focusing on different phases of development.
+
+### **📱 1st & 2nd Generation (Mobile App Focus)**
+- **1st Generation (v1.1 - v.x.x)** → **Initial development phase**, setting up the **core app structure, UI, and backend integration**.  
+  - This phase follows the **Big User Stories and Detailed User Stories standard** to ensure structured development.  
+  - 📌 **Refer to:** [`Student-HUB Project ITR0(copy 1.1).pdf`](Student-HUB%20Project%20ITR0(copy%201.1).pdf) for detailed planning and breakdown of features.  
+- **2nd Generation (v2.1 - v.x.x)** → **Advanced mobile app development**, focusing on making the app **production-ready** for **millions of users**.  
+- 🚀 **Once the mobile app is complete (App Store-ready), development shifts to the website.**  
+
+### **🌍 3rd Generation (Website Development Focus)**
+- **3rd Generation (v3.1 - v.x.x)** → **Dedicated web version development** with a **fully functional online platform**.  
+- 🔹 **Goal:** Ensure the website is **searchable**, user-friendly, and has **its own separate design & functionality**.  
+- 📌 **The website will be hosted with a custom domain & optimized for search engines.**  
+
+### **💻 4th Generation (Desktop Application Focus)**
+- **4th Generation (v4.1 - v.x.x)** → Expanding **StudentHUB** into a **desktop application**.  
+- 🔹 **Goal:** Provide a **native desktop experience** that integrates seamlessly with existing mobile & web platforms.  
+- 📌 **The desktop version will be downloadable from the official website.**  
+
+### **🚀 5th Generation & Beyond**
+- **5th Generation+** → Continuous updates, security patches, AI/ML features, and future scalability.  
+
+---
+
+## **📱 Android APK for Testing**
+- 📌 **APK Testing will be introduced in the 2nd Generation (Version 2.0+).**  
+- 📌 **Current release (v1.3) had a Beta APK, but a stable version will come in v2.0.**  
+
+For now, **testing requires running the frontend locally** using Expo.  
+
+---
+
+## **💡 Notes for Developers & Reviewers**
+- The **backend is already deployed**, so **no local setup is required**.  
+- The **APK file** is a **convenient alternative** for testing on Android.  
+- If running locally, follow the **Frontend Setup Guide** for step-by-step installation.  
+- Developer logs (`DevLogsFrontEnd.md` and `DevLogsBackEnd.md`) provide **detailed change tracking** per component.  
+
+📌 **For any issues, refer to the project documentation or contact the project owner. 🚀**  
