@@ -40,6 +40,7 @@ The **frontend** is developed using **React Native & Expo**, ensuring **cross-pl
 - 📂 **`app/`** → Contains **all primary UI screens & navigation** (e.g., `calendar.tsx`, `advising.tsx`).  
 - 📂 **`assets/`** → Holds **fonts (.ttf) & images (.png)** for UI branding.  
 - 📂 **`components/`** → **Reusable UI components** & a **tests folder** for frontend unit tests.  
+- 📂 **`components/__tests__`** → Contains the frontend tests  
 - 📂 **`constants/`** → Stores **color themes & global styles**.  
 - 📂 **`data/`** → Advising **chatbot response dataset**.  
 - 📂 **`hooks/`** → Custom React Native hooks for UI & theme management.  
