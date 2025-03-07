@@ -52,14 +52,14 @@ The **frontend** is developed using **React Native & Expo**, ensuring **cross-pl
 
 ---
 
-## **📂 Backend (Express.js & MongoDB)**
+## **📂 Backend (Express.js & PostgreSQL and MongoDB)**
 📌 **Location:** `backend/`  
-The **backend** is built using **Express.js (Node.js) and MongoDB**, providing a **RESTful API** for the StudentHUB app.  
+The **backend** is built using **Express.js (Node.js), PostgreSQL and MongoDB**, providing a **RESTful API** for the StudentHUB app.  
 
 ### **🔹 Key Backend Files**
 - 📄 **`server.js`** → **Core backend file** handling API requests, database connections, and business logic.  
 - 📄 **`routes/`** → Contains **API routes** for handling user requests.  
-- 📄 **`models/`** → Defines **MongoDB database schemas**.  
+- 📄 **`models/`** → Defines **PostgreSQL and MongoDB database schemas**.  
 
 📌 **Backend Development Logs:**  
 - 📄 **[DevLogsBackEnd.md](backend/DevLogsBackEnd.md)** → Tracks backend changes from **back v1.x to back v2.x**.  
