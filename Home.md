@@ -8,26 +8,27 @@ Welcome to the **StudentHUB Project**, a **multi-generation software solution** 
 ## **📂 Repository Structure**
 
 ### **📌 Core Project Files & Documentation**
-- 📂 **[frontend](frontend)** → Contains all frontend files.  
-
 - 📂 **[backend](backend)** → Contains all backend files. 
 
-- 📄 **.gitignore** → Defines files that should be excluded from Git commits.
-- 📄 **[INSTALLATION_GUIDE.md](INSTALLATION_GUIDE.md)** → Guide on how to **set up, run, and test** the StudentHUB app.  
-  - 📌 Explains **project structure**, **versioning**, and **generational development**.  
-  - 📌 Covers both **technical setup** and the **long-term roadmap** of the project.  
+- 📂 **[frontend](frontend)** → Contains all frontend files.  
 
-- 📄 **[FRONTEND_SETUP.md](frontend/FRONTEND_SETUP.md)** → Step-by-step **frontend setup guide** using **React Native & Expo**.  
+- 📄 **.gitignore** → Defines files that should be excluded from Git commits. 
 
 - 📄 **[BRAINSTORMING](BRAINSTORMING)** → **Early concept document** that shows how this project started with basic ideas and evolved into a structured plan.  
+
+- 📄 **[INSTALLATION_GUIDE.md](INSTALLATION_GUIDE.md)** → Guide on how to **set up, run, and test** the StudentHUB app.  
+  - 📌 Explains **project structure**, **versioning**, and **generational development**.  
+  - 📌 Covers both **technical setup** and the **long-term roadmap** of the project.   
+
+- 📄 **[Project Proposal.pdf](Project%20Proposal.pdf)** → **Official project Proposal document**.  
 
 - 📄 **[Student-HUB Project ITR0(copy 1.1).pdf](Student-HUB%20Project%20ITR0(copy%201.1).pdf)**  
   - 📌 **Vision statement, big user stories, and system architecture** (Pages 6 - 9).  
   - 📌 Documents how the **project is structured** and **planned across multiple iterations**.   
 
-- 📄 **[Project Proposal.pdf](Project%20Proposal.pdf)** → **Official project Proposal document**.  
-
 - 📄 **[log.txt](log.txt)** → **Chronological log of meetings, discussions, and key decisions** throughout development.  
+
+- 📄 **[FRONTEND_SETUP.md](frontend/FRONTEND_SETUP.md)** → Step-by-step **frontend setup guide** using **React Native & Expo** needed to test project as of Version 1 (also known as V1 or Generation 1). 
 
 ---
 
